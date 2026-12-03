@@ -10,8 +10,8 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ### Removido
 
-- Análise do SonarQube (workflow, `sonar-project.properties` e badges do README): o servidor foi desligado. O gate
-  dos PRs continua no workflow Testes.
+- Análise do SonarQube (workflow, `sonar-project.properties` e badges do README): o servidor foi desligado. O gate dos
+  PRs continua no workflow Testes.
 
 ### Adicionado
 
