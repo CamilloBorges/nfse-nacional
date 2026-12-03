@@ -8,6 +8,11 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ## [Não lançado]
 
+### Removido
+
+- Análise do SonarQube (workflow, `sonar-project.properties` e badges do README): o servidor foi desligado. O gate
+  dos PRs continua no workflow Testes.
+
 ### Adicionado
 
 - **Pasta "NFS-e Nacional" no menu do Directus**, agrupando as coleções da extensão em ordem (Empresas, Notas, Eventos,

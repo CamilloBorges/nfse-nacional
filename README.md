@@ -3,10 +3,6 @@
 # nfse-nacional
 
 [![Testes](https://github.com/CamilloBorges/nfse-nacional/actions/workflows/testes.yml/badge.svg)](https://github.com/CamilloBorges/nfse-nacional/actions/workflows/testes.yml)
-[![Quality Gate](https://sonar.bomgado.net/api/project_badges/measure?project=nfse-nacional&metric=alert_status&token=sqb_aaef068b51b64e3b978bb72c3f667e990a870b8c)](https://sonar.bomgado.net/summary/new_code?id=nfse-nacional)
-[![Cobertura](https://sonar.bomgado.net/api/project_badges/measure?project=nfse-nacional&metric=coverage&token=sqb_aaef068b51b64e3b978bb72c3f667e990a870b8c)](https://sonar.bomgado.net/component_measures?id=nfse-nacional&metric=coverage)
-[![Confiabilidade](https://sonar.bomgado.net/api/project_badges/measure?project=nfse-nacional&metric=reliability_rating&token=sqb_aaef068b51b64e3b978bb72c3f667e990a870b8c)](https://sonar.bomgado.net/summary/overall?id=nfse-nacional)
-[![Segurança](https://sonar.bomgado.net/api/project_badges/measure?project=nfse-nacional&metric=security_rating&token=sqb_aaef068b51b64e3b978bb72c3f667e990a870b8c)](https://sonar.bomgado.net/summary/overall?id=nfse-nacional)
 [![npm core](https://img.shields.io/npm/v/nfse-nacional-core?label=nfse-nacional-core)](https://www.npmjs.com/package/nfse-nacional-core)
 [![npm extensão](https://img.shields.io/npm/v/directus-extension-nfse-nacional?label=directus-extension)](https://www.npmjs.com/package/directus-extension-nfse-nacional)
 ![Directus](https://img.shields.io/badge/Directus-12-6644FF)
